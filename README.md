@@ -1,76 +1,100 @@
 # Astrea
-![Alt text](https://i.postimg.cc/3J9YjChc/Recording-2026-08-16-200039.gif)
+
+![Astrea Demo](https://i.postimg.cc/3J9YjChc/Recording-2026-08-16-200039.gif)
 
 ## Inspiration
-Wellness is an essential part of ones mental health. Yet because of loneliness, work, and stress people often neglect their overall wellness. Our memories are deeply intertwined with our wellness: the good, the bad, and the in between. Their memories are scattered, making it difficult to reflect on the journey of life and what makes it beautiful. This is why we built Astraea, it connects state of mind → with lived experiences → to memory constellations. 
 
-We found out that Emotional Journaling helps regulate emotions and benefits mental health. Our primary themes are to store everyday moments of happiness to help self-reflect.
-_________________________________________________________
+Wellness is an essential part of mental health. Yet, because of loneliness, work and stress, people often neglect their overall well-being.
+
+Our memories are deeply intertwined with our well-being: the good, the bad and everything in between. However, our memories are often scattered, making it difficult to reflect on our life journey and appreciate what makes it beautiful.
+
+This is why we built **Astrea**: a project that connects our state of mind → lived experiences → memory constellations.
+
+We discovered that emotional journaling can help regulate emotions and improve mental well-being. Our main goal is to help people preserve everyday moments of happiness and encourage self-reflection.
+
+---
+
 ## What it does
 
-Astrea is a smart mood journal with:
+Astrea is a smart mood journal with three main features:
 
-⤷**Stars**: This feature lets user store memories in the form of stars. They can write about their experiences and self reflect. Along with this they can include: photos, audio, video. User has the ability to choose and stack favourite memories.
+**Stars:** This feature allows users to store memories in the form of stars. They can write about their experiences and reflect on them. They can also include photos, audio and videos. Users can save and highlight their favourite memories.
 
-⤷**Constellations**: User can join their favourite memories to form constellations! Constellations can be associated by a feeling or a place. The user can overlook previous stars & constellations to help feel better or know their progress!
+**Constellations:** Users can connect their favourite memories to form constellations. These constellations can be associated with a feeling or a place. Users can revisit previous stars and constellations to reflect on their journey, feel better or recognise their progress.
 
-⤷**Brighter Day**: This is a make tomorrow better feature. Where based on past experiences, and association of tasks & schedules the user gets recommendation of how to make the next day better!
+**Brighter Day:** A feature designed to help make tomorrow better. Based on past experiences and the association of tasks and schedules, users receive recommendations on how to improve their next day.
 
-_________________________________________________________
+---
 
-## How we build it
+## How we built it
 
-We built it with html, flask, css and a SQLite database. Before starting the code, we wanted to ensure we had a clear vision of what we wanted to build, so we created a mockup in Figma.
+We built Astrea using HTML, Flask, CSS and an SQLite database.
 
-After finalizing the mockup, we began developing a simple Flask app without any design and then integrated the design into the workflow.
+Before starting to code, we wanted to make sure we had a clear vision of what we wanted to build, so we first created a mockup in Figma.
 
-We managed the project using GitHub Issues, dividing the work into tasks, which was essential for staying organized during a time-constrained hackathon.
+After finalising the mockup, we started by developing a simple Flask application without any design, then gradually integrated the visual elements into the application.
+
+We managed the project using GitHub Issues, dividing the work into smaller tasks. This was essential for staying organised and working efficiently during a time-constrained hackathon.
+
+---
 
 ## How to run it
 
-You need to install python and flask if you want to run it locally.
+You need to have Python installed to run the application locally.
 
-With : `pip install flask`
+Install Flask using:
 
-And to start the app locally :
+```bash
+pip install flask
+```
 
-`python app.py`
+To start the application locally, run:
 
-or
+```bash
+python app.py
+```
 
-`flask run`
+Alternatively, you can use:
 
-_________________________________________________________
+```bash
+flask run
+```
+
+---
 
 ## Gallery
-*★★★★★ Get your Wellness ratings + Log it! ★★★★★*
+
+**Wellness Ratings**
+
 ![Get your Wellness ratings + Log it!](https://github.com/user-attachments/assets/20b4e811-6951-46a8-b9ad-8ab06ec6dd49)
 
-*★★★★★ Journal entries! With mood entries ★★★★★*
+**Journal Entries and Mood Tracking**
+
 ![Journal entries! With mood entries](https://github.com/user-attachments/assets/3f35099a-81f0-4849-8b0d-8c0d35484b90)
 
-*★★ Personalised advice based on wellness activities! ★*
+**Personalised Recommendations**
+
 ![Personalised advice based on wellness activities!](https://github.com/user-attachments/assets/ebffde0f-9a4a-4324-a533-aa7e7f91003e)
 
-*★ Your Memories are constellations in the night sky! ★*
+**Memory Constellations**
+
 ![Your Memories are constellations in the night sky!](https://github.com/user-attachments/assets/e22392c4-14d6-46f5-9698-8db71429e993)
 
-*Wellness Checker! Check your wellbeing & keep track!*
+**Wellness Checker**
+
 ![Wellness Checker! Check your wellbeing & keep track!](https://github.com/user-attachments/assets/79d3c056-80dc-4604-a627-3276a4eb1fbe)
 
-_________________________________________________________
+---
 
-## Links / Ressources
+## Links and Resources
 
-• [_WHO: On loneliness issues_](https://www.who.int/teams/social-determinants-of-health/demographic-change-and-healthy-ageing/social-isolation-and-loneliness)|_World Health Organization_
+- [World Health Organization – Social Isolation and Loneliness](https://www.who.int/teams/social-determinants-of-health/demographic-change-and-healthy-ageing/social-isolation-and-loneliness)
+- [Indian Journal of Psychiatry – Journaling and Mood](http://ijiapp.com/abstractArticleContentBrowse/IJPP/38492/JPJ/fullText)
+- [Psychology Today – The Benefits of Reliving Your Happy Memories](https://www.psychologytoday.com/us/blog/a-buoyant-life/202303/the-benefits-of-reliving-your-happy-memories)
+- [Live Application – Astrea](https://technology-for-wellness.onrender.com)
 
-• [_Journaling helps enhance mood_](http://ijiapp.com/abstractArticleContentBrowse/IJPP/38492/JPJ/fullText)|_Indian Journal of Psychiatry_
+**Astrea Homepage**
 
-• [_Benefits of reliving your happy memories_](https://www.psychologytoday.com/us/blog/a-buoyant-life/202303/the-benefits-of-reliving-your-happy-memories)|_PsychologyToday_
-
-• [_Deployed_App_](https://technology-for-wellness.onrender.com)|_Render_Deployment_
-
-*★★★★★★ Home page of Astea ★★★★★★★*
-
-*Build with love and care*
 ![Home page of Astrea](https://github.com/user-attachments/assets/8b7bf05b-47ca-4cce-ab78-c16c87f80a50)
+
+*Built with love and care.*
